@@ -11,7 +11,7 @@
   "slides": ["bienvenida", "texto", "qr", "redes", "silencio"],
   "redes": [
     { "nombre": "Instagram", "usuario": "@fundbarcelo",      "icono": "instagram" },
-    { "nombre": "X",         "usuario": "@Fundbarcelo",      "icono": "x" },
+    { "nombre": "TikTok",    "usuario": "@fundacion.barcelo", "icono": "tiktok" },
     { "nombre": "Facebook",  "usuario": "@fundacionbarcelo", "icono": "facebook" },
     { "nombre": "LinkedIn",  "usuario": "@fundacionbarcelo", "icono": "linkedin" }
   ]
